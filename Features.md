@@ -11,7 +11,7 @@ The primary features of Diplomacy Fixes include:
 * [War Exhaustion](#war-exhaustion)
 * [Expansionism](#expansionism)
 * [Donate Money to Lords](#donate-money-to-lords)
-* [Influence Balancing](#influence-balancing-corruption-and-influence-decay)
+* [Influence Balancing](#influence-balancing)
 
 # Messengers
 
@@ -42,4 +42,6 @@ Currently, the score required for an AI faction to propose peace with either the
 
 # Expansionism
 # Donate Money to Lords
-# Influence Balancing (Corruption and Influence Decay)
+# Influence Balancing
+## Corruption
+## Influence Decay
