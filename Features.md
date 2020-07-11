@@ -47,4 +47,4 @@ As of Bannerlord e1.4.2, influence tends to inflate as the game progresses. Beca
 ## Corruption
 Corruption is a mechanic that incurs a daily influence cost when a clan holds too many fiefs. 
 ## Influence Decay
-Influence should be use-it-or-lose-it resource, as it solves many of the issues outlined above. The mod will assess a a daily influence cost when a clan is carrying too much influence. Once the clan has a reasonable influence bank, this decay will cease.
+Influence as a use-it-or-lose-it resource solves many of the issues outlined above. The mod will assess a a daily influence cost when a clan is carrying too much influence. Once the clan has a reasonable influence bank, this decay will cease.
