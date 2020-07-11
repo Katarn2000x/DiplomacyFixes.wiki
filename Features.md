@@ -1,6 +1,6 @@
 The primary features of Diplomacy Fixes include:
 
-* [Messengers](Messengers)
+* [Messengers](markdown-header-messengers)
 * [Alliances](Alliances)
 * [Non-Aggression Pacts](Pacts)
 * [Usurp the throne of an AI kingdom](Usurp)
