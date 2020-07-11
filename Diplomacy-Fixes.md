@@ -8,7 +8,7 @@ Diplomacy Fixes is current compatible with Bannerlord versions:
 * e1.4.0 (old mod version)
 
 # Suggestions
-I appreciate any suggestions you have for both features to add and ways to balance the default settings of the mod. Feel free to join
+I appreciate any suggestions you have for both features to add and ways to balance the default settings of the mod. The best place to submit a suggestion is through the Discord channel, but I also source suggestions from the comment thread of the [mod page on NexusMods](https://www.nexusmods.com/mountandblade2bannerlord/mods/832).
 
 # Roadmap
 Diplomacy Fixes roadmap is hosted on Trello. Feel free to browse!  
