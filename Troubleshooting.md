@@ -1,0 +1,4 @@
+1. I recommend using Vortex to install mods for Bannerlord. it makes the process for installing and managing the updates of mods very easy. It also prevents installation issues that can occur. 
+1. Make sure you are using the correct version of the mod for your version of Bannerlord. This mod supports both the stable and beta branches of the game but often has separate downloads to support these versions.
+1. Using a mod launcher that can help order mods properly can prevent mod conflicts. Bannerlord Mod Launcher﻿﻿ is the launcher that I use and is well-supported.
+1. If you are running MCM standalone, make sure to upgrade to the latest version and load it before Diplomacy Fixes in the load order.
