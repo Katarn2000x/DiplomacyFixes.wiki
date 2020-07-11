@@ -14,14 +14,32 @@ The primary features of Diplomacy Fixes include:
 * [Influence Balancing](#influence-balancing-corruption-and-influence-decay)
 
 # Messengers
+
+Messengers can be sent to any character through that character's Encyclopedia page. Messengers can also be sent to kingdom leaders through the Kingdom Diplomacy page. Sending messengers costs influence. These costs can be configured through the Mod Options page on the main menu. 
+
+Note: As of v1.1.5 messengers will not arrive when the player is engaged in another event, like a siege, raid, or staying at a settlement. This was done to prevent some crashes until I am able to work it out. If the player is on the world map doing other things, messengers will arrive.
+
 # Alliances
 # Non-Aggression Pacts
 # Usurp the throne of a Kingdom
 # Grant fiefs to clans in your kingdom
 # Claiming fiefs that you captured
+The ability to claim player-taken settlements without a vote was introduced in v1.1.3. Immediately upon taking a settlement, you will have the option to claim it for yourself. This will bypass the vote and give you your settlement!
+
 # Improved Diplomacy User Interface
 # Vassal Diplomacy Control
+
 # War Exhaustion
+
+War exhaustion is a new mechanic introduced in v1.1.0. This is a score that builds up over time until it forces a kingdom to make peace with another kingdom. Contributing factors include:
+* Duration of the war
+* Casualties
+* Settlements Lost
+* Villages Raided  
+
+Currently, the score required for an AI faction to propose peace with either the player or another AI faction is 100. The amount of war exhaustion incurred by an event is configurable in the mod options page!
+
+
 # Expansionism
 # Donate Money to Lords
 # Influence Balancing (Corruption and Influence Decay)
