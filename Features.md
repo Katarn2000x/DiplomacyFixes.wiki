@@ -2,7 +2,7 @@ The primary features of Diplomacy Fixes include:
 
 * [Messengers](Messengers)
 * [Alliances](Alliances)
-* [Non-Aggression Pacts](non-aggression-pacts)
+* [Non-Aggression Pacts](#non-aggression-pacts)
 * [Usurp the throne of an AI kingdom](Usurp)
 * [Grant fiefs to clans in your kingdom](GrantFief)
 * [Right of first refusal on claiming fiefs that you led the assault on](ClaimFief)
