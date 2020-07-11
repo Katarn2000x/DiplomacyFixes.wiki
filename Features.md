@@ -31,7 +31,7 @@ The ability to claim player-taken settlements without a vote was introduced in v
 
 # War Exhaustion
 
-War exhaustion is a new mechanic introduced in v1.1.0. This is a score that builds up over time until it forces a kingdom to make peace with another kingdom. Contributing factors include:
+War exhaustion is a mechanic that was introduced in v1.1.0. This is a score that builds up over time until it forces a kingdom to make peace with another kingdom. Contributing factors include:
 * Duration of the war
 * Casualties
 * Settlements Lost
@@ -43,5 +43,6 @@ Currently, the score required for an AI faction to propose peace with either the
 # Expansionism
 # Donate Money to Lords
 # Influence Balancing
+As of Bannerlord e1.4.2, influence tends to inflate as the game progresses. Because influence is so p
 ## Corruption
 ## Influence Decay
