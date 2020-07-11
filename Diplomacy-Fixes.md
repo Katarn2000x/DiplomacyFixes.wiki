@@ -1,8 +1,13 @@
 # Overview 
-DiplomacyFixes is a mod that seeks to improve the state of diplomacy and politics in Mount and Blade II: Bannerlord. 
+DiplomacyFixes is a mod that seeks to improve the state of diplomacy and politics in Mount and Blade II: Bannerlord.
 
 # Suggestions
+I appreciate any suggestions you have for both features to add and ways to balance the default settings of the mod. Feel free to join
 
 # Roadmap
 Diplomacy Fixes roadmap is hosted on Trello. Feel free to browse!  
 https://trello.com/b/vywH9EEt
+
+# Contact
+I maintain a Discord community to host discussion about the mod and to source suggestions from the community. Join us and contribute to the discussion!
+https://discord.gg/nFQ2wFy
