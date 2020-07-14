@@ -33,7 +33,7 @@ Willingness to form an alliance is based on:
 Factions can form non-aggression pacts with one another. These are limited duration agreements (configurable in the mod options) that prevent these factions from declaring war on one another.
 # Usurp the throne of a Kingdom
 Note: this feature is still being balanced.  
-The player can usurp the throne of kingdoms in the game. When the throne is usurped, the player clan becomes the ruling clan of the kingdom. The player clan pays influence equal to the total influence of the ruling clan. The former ruling clan loses all of their influence.
+The player can usurp the throne of kingdoms in the game. When the throne is usurped, the player clan becomes the ruling clan of the kingdom. The player clan pays influence equal to the total influence of the ruling clan. The former ruling clan loses all of their influence. This feature is accessible in the Kingdom Management Clan page when the player clan is selected.
 
 The usurping clan needs to have both:
 * more influence than the ruling clan
@@ -47,6 +47,7 @@ As a ruler of a kingdom, the player can grant fiefs to other clans in their king
 The ability to claim player-taken settlements without a vote was introduced in v1.1.3. Immediately upon taking a settlement, you will have the option to claim it for yourself. This will bypass the vote and give you your settlement!
 
 # Improved Diplomacy User Interface
+This mod redesigns some of the user interfaces in the game to show valuable information to the player. The Kingdom Management Diplomacy page has received numerous updates. Various features have also been added to the Kingdom Management Clan page and Encyclopedia.
 # Vassal Diplomacy Control
 The player may want to control the politics of their faction without being the ruler. The setting "Enable Player Kingdom Diplomacy Control" will allow the player to propose alliances, non-aggression pacts, peace, and war without being the ruler of the kingdom. Influence and gold costs will still be paid for the player, although the relationship modifiers for the diplomatic agreements will still be based on the ruler's relations.
 
