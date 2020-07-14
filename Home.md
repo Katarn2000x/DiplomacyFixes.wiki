@@ -19,4 +19,4 @@ Diplomacy Fixes [roadmap](https://trello.com/b/vywH9EEt) is hosted on Trello. Fe
 
 # Contact
 Join us on Discord and contribute to the discussion!  
-[![Join us on Discord!](https://discordapp.com/api/guilds/704175514859995146/widget.png?style=banner2)](https://discord.gg/nFQ2wFy)
+[![Join us on Discord!](https://discordapp.com/api/guilds/704175514859995146/widget.png?style=banner2 "Join us on Discord!")](https://discord.gg/nFQ2wFy)
