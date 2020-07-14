@@ -41,6 +41,10 @@ Currently, the score required for an AI faction to propose peace with either the
 
 
 # Expansionism
+
+Expansionism is a score tracked for each kingdom in the game. This score will impact your ability to form diplomatic agreements with other factions. If your expansionism score is too high, other factions will not want to be associated with you. 
+
+Expansionism is gained by besieging and capturing settlements, and slowly decays away. There is a certain amount of base expansionism for each settlement that will not decay away. This will prevent factions from becoming extremely large without consequences.
 # Donate Money to Lords
 # Influence Balancing
 As of Bannerlord e1.4.2, influence tends to inflate as the game progresses. Because influence is so plentiful in the late game, it leads to unintended behaviors by the AI. Late in the game, clans leading kingdoms tend to claim most of the fiefs taken by their kingdom because they have enough influence to override every election. Clans have enough influence to form armies at any time, leading to large armies traversing the land more often than smaller groups. Because clans have so much influence, they initiate a lot of kingdom proposals that lead to frequent elections in a kingdom. This mod makes an attempt to balance influence.
