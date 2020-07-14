@@ -23,6 +23,7 @@ Note: As of v1.1.5 messengers will not arrive when the player is engaged in anot
 # Non-Aggression Pacts
 # Usurp the throne of a Kingdom
 # Grant fiefs to clans in your kingdom
+As a ruler of a kingdom, the player can grant fiefs to other clans in their kingdom. Granting fiefs will raise relations with that clan, with the relation gain related to the prosperity of the fief. The higher the prosperity, the higher the relation gain. A ruler may want to claim fiefs for themselves to later grant them to their clan of choice.
 # Claiming fiefs that you captured
 The ability to claim player-taken settlements without a vote was introduced in v1.1.3. Immediately upon taking a settlement, you will have the option to claim it for yourself. This will bypass the vote and give you your settlement!
 
