@@ -29,7 +29,7 @@ The ability to claim player-taken settlements without a vote was introduced in v
 
 # Improved Diplomacy User Interface
 # Vassal Diplomacy Control
-The player may want to control the politics of their faction without being the ruler. The setting "Enable Player Kingdom Diplomacy Control" will allow the player to propose alliances, non-aggression pacts, peace, and war without being the ruler of the kingdom. Influence and gold costs will still be paid for the player, although the relationship modifiers for the diplomatic agreements will still be the ruler's.
+The player may want to control the politics of their faction without being the ruler. The setting "Enable Player Kingdom Diplomacy Control" will allow the player to propose alliances, non-aggression pacts, peace, and war without being the ruler of the kingdom. Influence and gold costs will still be paid for the player, although the relationship modifiers for the diplomatic agreements will still be based on the ruler's relations.
 
 # War Exhaustion
 
