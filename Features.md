@@ -1,4 +1,4 @@
-The primary features of Diplomacy Fixes include:
+Key features of Diplomacy Fixes include:
 
 * [Messengers](#messengers)
 * [Alliances](#alliances)
