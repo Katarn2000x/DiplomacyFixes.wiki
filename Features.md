@@ -20,6 +20,15 @@ Messengers can be sent to any character through that character's Encyclopedia pa
 Note: As of v1.1.5 messengers will not arrive when the player is engaged in another event, like a siege, raid, or staying at a settlement. This was done to prevent some crashes until I am able to work it out. If the player is on the world map doing other things, messengers will arrive.
 
 # Alliances
+Factions can form alliances with one another. 
+Willingness to form an alliance is based on:
+* Existing Alliances (kingdoms with existing alliances usually do not want to ally)
+* Relations between the faction leaders (higher relation is better)
+* Common Enemies (more common enemies is better)
+* Kingdom Strength (weaker factions want to ally)
+* Expansionism (the lower your faction's expansionism, the better)
+
+Alliances in Diplomacy Fixes are defensive alliances (as of v1.5.7) where a faction will declare war on an aggressor of their ally. Factions will not declare war if their ally is the aggressor in a war.
 # Non-Aggression Pacts
 # Usurp the throne of a Kingdom
 # Grant fiefs to clans in your kingdom
