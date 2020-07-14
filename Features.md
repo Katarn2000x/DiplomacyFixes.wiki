@@ -73,6 +73,6 @@ The player can donate gold to other clans in their kingdom. Donating money will 
 # Influence Balancing
 Clans tend to stockpile influence as the game progresses. Because influence is so plentiful in the late game, it leads to unintended behaviors by the AI. Late in the game, clans leading kingdoms tend to claim most of the fiefs taken by their kingdom because they have enough influence to override every election. Clans have enough influence to form armies at any time, leading to large armies traversing the land more often than smaller groups. Because clans have so much influence, they initiate a lot of kingdom proposals that lead to frequent elections in a kingdom. This mod makes an attempt to balance influence.
 ## Corruption
-Corruption is a mechanic that incurs a daily influence cost when a clan holds too many fiefs. 
+Corruption is a mechanic that incurs a daily influence cost when a clan holds too many fiefs. A clan can hold a number of fiefs equal to their clan tier before incurring a corruption penalty. e.g. a clan with tier 5 is able to hold 5 fiefs with no penalty.
 ## Influence Decay
 Influence as a use-it-or-lose-it resource solves many of the issues outlined above. The mod will assess a a daily influence cost when a clan is carrying too much influence. Once the clan has a reasonable influence bank, this decay will cease.
