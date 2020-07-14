@@ -18,5 +18,5 @@ Diplomacy Fixes [roadmap](https://trello.com/b/vywH9EEt) is hosted on Trello. Fe
 
 
 # Contact
-I maintain a Discord community to host discussion about the mod and to source suggestions from the community. Join us and contribute to the discussion!
-https://discord.gg/nFQ2wFy
+Join us on Discord and contribute to the discussion!  
+[![Join us on Discord!](https://discordapp.com/api/guilds/704175514859995146/widget.png?style=banner2)](https://discord.gg/nFQ2wFy)
