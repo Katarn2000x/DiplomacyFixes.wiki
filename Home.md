@@ -34,6 +34,19 @@ I appreciate any suggestions you have for both features to add and ways to balan
 Join us on Discord and contribute to the discussion!  
 [![Join us on Discord!](https://discordapp.com/api/guilds/704175514859995146/widget.png?style=banner2 "Join us on Discord!")](https://discord.gg/nFQ2wFy)
 
+## Bug Reports
+If you are experiencing crashes, there are a few ways that will help me troubleshoot the issue. Please report it in the bug section of the NexusMods page.
+
+As part of the bug report, please provide:
+* An error message. Error messages can be collected using [BetterExecptionWindow](https://www.nexusmods.com/mountandblade2bannerlord/mods/404)﻿
+* Your Bannerlord version
+* The mod list & load order (screenshots of launcher preferred)
+* The context or action that preceeded the crash
+
+A save file may be requested.
+
+With this information, I should be able to pinpoint the cause of the crashes and release a fix!
+
 ## Recommended Mods
 [Bannerlord Mod Launcher](https://www.nexusmods.com/mountandblade2bannerlord/mods/265)﻿﻿ - incredibly helpful for modifying and saving load orders and activating/deactivating mods.
 [Sound The Alarm](https://www.nexusmods.com/mountandblade2bannerlord/mods/306)﻿﻿ - this mod will add pop-up windows that notify you events, like declaring war and making peace!
