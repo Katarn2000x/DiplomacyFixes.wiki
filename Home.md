@@ -2,6 +2,13 @@
 Diplomacy Fixes is a mod that seeks to improve the state of diplomacy and politics in Mount and Blade II: Bannerlord. 
 Releases are available to download at [NexusMods](https://www.nexusmods.com/mountandblade2bannerlord/mods/832).
 
+# Installation
+1. Extract the folder ("DiplomacyFixes") to your M&B: Bannerlord "Modules" folder.  
+(Default Location: C:\Program Files (x86)\Steam\steamapps\common\Mount & Blade II Bannerlord\Modules)
+1. Within the Game's Launcher, tick the "Diplomacy Fixes" mod to Enable it.
+
+It is **highly recommended** to use a mod launcher to properly order your modlist. I recommend using the [Bannerlord Mod Launcher](https://www.nexusmods.com/mountandblade2bannerlord/mods/265).
+
 # Compatibility
 ## Bannerlord Version Compatibility
 Diplomacy Fixes is current compatible with Bannerlord versions:
