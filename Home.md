@@ -1,5 +1,6 @@
 # Overview 
-Diplomacy Fixes is a mod that seeks to improve the state of diplomacy and politics in Mount and Blade II: Bannerlord.
+Diplomacy Fixes is a mod that seeks to improve the state of diplomacy and politics in Mount and Blade II: Bannerlord. 
+Releases are available to download at [NexusMods](https://www.nexusmods.com/mountandblade2bannerlord/mods/832).
 
 # Compatibility
 ## Bannerlord Version Compatibility
