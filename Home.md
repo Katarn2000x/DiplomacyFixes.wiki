@@ -13,6 +13,8 @@ See [Features](Features)
 It is **highly recommended** to use a mod launcher to properly order your modlist. I recommend using the [Bannerlord Mod Launcher](https://www.nexusmods.com/mountandblade2bannerlord/mods/265).
 
 ## Compatibility
+Diplomacy Fixes does not require a fresh save. It can be added and removed at any time. However, any save data that Diplomacy Fixes creates will disappear if the mod is saved while deactivated.
+
 ### Bannerlord Version Compatibility
 Diplomacy Fixes is current compatible with Bannerlord versions:
 * e1.4.1
