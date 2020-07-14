@@ -20,7 +20,8 @@ Messengers can be sent to any character through that character's Encyclopedia pa
 Note: As of v1.1.5 messengers will not arrive when the player is engaged in another event, like a siege, raid, or staying at a settlement. This was done to prevent some crashes until I am able to work it out. If the player is on the world map doing other things, messengers will arrive.
 
 # Alliances
-Factions can form alliances with one another. 
+Factions can form alliances with one another. Allies cannot declare war on one another. Alliances in Diplomacy Fixes are defensive alliances (as of v1.5.7) where a faction will declare war on an aggressor of their ally. Factions will not declare war if their ally is the aggressor in a war.
+
 Willingness to form an alliance is based on:
 * Existing Alliances (kingdoms with existing alliances usually do not want to ally)
 * Relations between the faction leaders (higher relation is better)
@@ -28,9 +29,18 @@ Willingness to form an alliance is based on:
 * Kingdom Strength (weaker factions want to ally)
 * Expansionism (the lower your faction's expansionism, the better)
 
-Alliances in Diplomacy Fixes are defensive alliances (as of v1.5.7) where a faction will declare war on an aggressor of their ally. Factions will not declare war if their ally is the aggressor in a war.
 # Non-Aggression Pacts
+Factions can form non-aggression pacts with one another. These are limited duration agreements (configurable in the mod options) that prevent these factions from declaring war on one another.
 # Usurp the throne of a Kingdom
+Note: this feature is still being balanced.  
+The player can usurp the throne of kingdoms in the game. When the throne is usurped, the player clan becomes the ruling clan of the kingdom. The player clan pays influence equal to the total influence of the ruling clan. The former ruling clan loses all of their influence.
+
+The usurping clan needs to have both:
+* more influence than the ruling clan
+* more supporting clan tiers than the ruling clan 
+
+You need higher relations with a clan than the ruling clan to gain the support of their clan tiers.
+
 # Grant fiefs to clans in your kingdom
 As a ruler of a kingdom, the player can grant fiefs to other clans in their kingdom. Granting fiefs will raise relations with that clan, with the relation gain related to the prosperity of the fief. The higher the prosperity, the higher the relation gain. A ruler may want to claim fiefs for themselves to later grant them to their clan of choice.
 # Claiming fiefs that you captured
