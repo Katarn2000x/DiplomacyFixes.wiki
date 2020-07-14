@@ -71,7 +71,7 @@ Expansionism is gained by besieging and capturing settlements, and slowly decays
 
 The player can donate gold to other clans in their kingdom. Donating money will raise their relations with the clan that they are donating to.
 # Influence Balancing
-As of Bannerlord e1.4.2, influence tends to inflate as the game progresses. Because influence is so plentiful in the late game, it leads to unintended behaviors by the AI. Late in the game, clans leading kingdoms tend to claim most of the fiefs taken by their kingdom because they have enough influence to override every election. Clans have enough influence to form armies at any time, leading to large armies traversing the land more often than smaller groups. Because clans have so much influence, they initiate a lot of kingdom proposals that lead to frequent elections in a kingdom. This mod makes an attempt to balance influence.
+Clans tend to stockpile influence as the game progresses. Because influence is so plentiful in the late game, it leads to unintended behaviors by the AI. Late in the game, clans leading kingdoms tend to claim most of the fiefs taken by their kingdom because they have enough influence to override every election. Clans have enough influence to form armies at any time, leading to large armies traversing the land more often than smaller groups. Because clans have so much influence, they initiate a lot of kingdom proposals that lead to frequent elections in a kingdom. This mod makes an attempt to balance influence.
 ## Corruption
 Corruption is a mechanic that incurs a daily influence cost when a clan holds too many fiefs. 
 ## Influence Decay
